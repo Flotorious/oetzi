@@ -1,5 +1,5 @@
 <nav class="d-flex align-items-center" style="--bs-breadcrumb-divider: '|';" aria-label="breadcrumb">
-    <ol class="breadcrumb mb-0">
+    <ol class="breadcrumb mb-0 align-items-center">
         <li class="breadcrumb-item"><strong>Date:</strong> {{ "now"|date("Y-m-d H:i") }}</li>
         <li class="breadcrumb-item"><strong>MeterID:</strong> {{ user.meterIdentifier }}</li>
         <li class="breadcrumb-item"><strong>Name:</strong> {{ user.firstName }} {{ user.lastName }}</li>
@@ -36,4 +36,11 @@
             {{ currentMonthConst|format_currency('EUR') }}
         </li>
     </ol>
+    <div class="pl-2 ps-2">
+        <eddie-connect-button
+                data-need-id="Some-Id-that-needs-to-be-changed"
+                connection-id="1"
+        >
+        </eddie-connect-button>
+    </div>
 </nav>
