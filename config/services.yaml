@@ -22,3 +22,9 @@ services:
 
     # add more service definitions when explicit configuration is needed
     # please note that last definitions always *replace* previous ones
+    App\Service\EnergyDataFetcher:
+      arguments:
+        $mqttPassword: '%env(SINAPSI_MQTT_PASSWORD)%'
+        $mqttUser: '%env(SINAPSI_MQTT_USER)%'
+        $mqttServer: '%env(SINAPSI_MQTT_SERVER)%'
+        $mqttTopic: '%env(SINAPSI_MQTT_TOPIC)%'
