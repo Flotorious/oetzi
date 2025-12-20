@@ -62,7 +62,7 @@ class UserDashboardController extends AbstractDashboardController
         $currentMonthConst = $this->userEnergySnapshotRepository->getTotalMonthlyCostUntil($user, $today);
         $lastMonthConst = $this->userEnergySnapshotRepository->getTotalMonthlyCostUntil($user, $lastMonthSameDay);
         if ($lastMonthConst === 0.0) {
-            $changeMonthlyConst = $currentMonthConst > 0 ? 100 : 0;
+            $changeMonthlyConst = $currentMonthConst;
         } else {
             $changeMonthlyConst = $currentMonthConst - $lastMonthConst;
         }
